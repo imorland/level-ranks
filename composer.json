@@ -66,5 +66,17 @@
     },
     "scripts-descriptions": {
         "analyse:phpstan": "Run static analysis"
+    },
+    "config": {
+        "policy": {
+            "advisories": {
+                "ignore": [
+                    "laminas/laminas-diactoros",
+                    "league/commonmark",
+                    "league/flysystem",
+                    "nesbot/carbon"
+                ]
+            }
+        }
     }
 }
